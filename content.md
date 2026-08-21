@@ -1,6 +1,6 @@
 # Creating Dictionaries
 
-in Python, Dictionaries use curly braces `{}`{.python}. A key and its corresponding value are separated by a colon `:`  {.python}, and key-value pairs are separated by commas `,`{.python}:
+in Python, Dictionaries use curly braces `{}`{.python}. A key and its corresponding value are separated by a colon `:`{.python}, and key-value pairs are separated by commas `,`{.python}:
 
 ```py-cell
 atomic_numbers = {"H": 1, "He": 2, "Li": 3}
