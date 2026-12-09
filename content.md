@@ -40,7 +40,7 @@ print(grades["Alice"])
 
 # Keys and Values Can Be Different Types
 
-Values can be any type. Keys are more restrictive in terms of what type can be used - strings and numeric values are most common (the technical requirement is that keys must be <strong>hashable</strong>). Within these constraints, a single dictionary can have a mixture of key and value types:
+Values can be any type. Keys are more restrictive in terms of what type can be used - strings and numeric values are most common (the technical requirement is that keys must be **hashable**). Within these constraints, a single dictionary can have a mixture of key and value types:
 
 ```py-cell
 mixed_dict = {
